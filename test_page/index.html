@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WikiSport Tracker Test Page</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 2rem;
+        line-height: 1.5;
+      }
+      .spacer {
+        height: 1800px;
+        background: linear-gradient(180deg, #ffffff, #e6f2ff);
+        border: 1px dashed #93c5fd;
+        margin: 1rem 0;
+      }
+      form {
+        margin-top: 1rem;
+      }
+      input {
+        padding: 0.5rem;
+        margin-right: 0.5rem;
+      }
+      button,
+      a {
+        margin-right: 0.75rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>WikiSport Tracker Local Test Page</h1>
+
+    <p>
+      <a id="normal-link" class="cta-link" href="https://example.com" target="_blank" rel="noreferrer">Normal Link</a>
+      <a
+        id="sponsor-link"
+        class="cta-link sponsor-link"
+        href="https://example.com/sponsor"
+        data-sponsor="test_sponsor"
+        target="_blank"
+        rel="noreferrer"
+      >
+        Sponsor Link
+      </a>
+      <button id="primary-test-button" class="cta-button" type="button">Test Button</button>
+    </p>
+
+    <div class="spacer">
+      <p>Scroll down to trigger depth events (25, 50, 75, 100).</p>
+    </div>
+
+    <form id="newsletter-form">
+      <label for="email">Newsletter Email</label>
+      <input id="email" type="email" name="email" placeholder="you@example.com" required />
+      <button type="submit">Subscribe</button>
+    </form>
+
+    <script src="../tracker/tracker.js"></script>
+  </body>
+</html>

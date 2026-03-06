@@ -1,0 +1,55 @@
+@baseUrl = http://127.0.0.1:8000
+
+### Root health
+GET {{baseUrl}}/
+
+### Ingest sample event
+POST {{baseUrl}}/events
+Content-Type: application/json
+
+{
+  "event_type": "pageview",
+  "page_url": "http://127.0.0.1:5501/test_page/index.html?utm_source=google&utm_medium=cpc&utm_campaign=spring_launch",
+  "path": "/test_page/index.html",
+  "session_id": "session-demo-001",
+  "referrer": "http://localhost:5501",
+  "referrer_source": "localhost",
+  "utm_source": "google",
+  "utm_medium": "cpc",
+  "utm_campaign": "spring_launch",
+  "utm_term": "football shoes",
+  "utm_content": "banner_a",
+  "device_type": "desktop",
+  "user_agent": "REST Client",
+  "timestamp": "2026-03-06T10:00:00Z"
+}
+
+### Summary metrics
+GET {{baseUrl}}/metrics/summary
+
+### Most visited pages
+GET {{baseUrl}}/metrics/pages
+
+### Event counts by type
+GET {{baseUrl}}/metrics/events
+
+### Referrer breakdown
+GET {{baseUrl}}/metrics/referrers
+
+### Device breakdown
+GET {{baseUrl}}/metrics/devices
+
+### UTM summary
+GET {{baseUrl}}/metrics/utm
+
+### Scroll depth stats
+GET {{baseUrl}}/metrics/scroll
+
+### Top clicked elements
+GET {{baseUrl}}/metrics/top-clicks
+
+### Sponsor performance
+GET {{baseUrl}}/metrics/sponsors
+
+### Session summary
+GET {{baseUrl}}/metrics/sessions

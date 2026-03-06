@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WikiSport Analytics Dashboard</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>WikiSport Analytics MVP Dashboard</h1>
+        <p>Live metrics from the local FastAPI backend.</p>
+      </header>
+
+      <section class="cards">
+        <article class="card">
+          <h2>Total Events</h2>
+          <p id="total-events">0</p>
+        </article>
+        <article class="card">
+          <h2>Total Pageviews</h2>
+          <p id="total-pageviews">0</p>
+        </article>
+        <article class="card">
+          <h2>Total Sponsor Clicks</h2>
+          <p id="total-sponsor-clicks">0</p>
+        </article>
+        <article class="card">
+          <h2>Newsletter Submits</h2>
+          <p id="total-newsletter-submits">0</p>
+        </article>
+      </section>
+
+      <section class="panel">
+        <h2>Most Visited Pages</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Page URL</th>
+              <th>Views</th>
+            </tr>
+          </thead>
+          <tbody id="pages-table-body"></tbody>
+        </table>
+      </section>
+
+      <section class="panel">
+        <h2>Event Counts by Type</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Event Type</th>
+              <th>Count</th>
+            </tr>
+          </thead>
+          <tbody id="events-table-body"></tbody>
+        </table>
+      </section>
+
+      <section class="panel">
+        <h2>Referrer Breakdown</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Referrer Source</th>
+              <th>Count</th>
+            </tr>
+          </thead>
+          <tbody id="referrers-table-body"></tbody>
+        </table>
+      </section>
+
+      <section class="panel">
+        <h2>Device Breakdown</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Device Type</th>
+              <th>Count</th>
+            </tr>
+          </thead>
+          <tbody id="devices-table-body"></tbody>
+        </table>
+      </section>
+
+      <section class="panel">
+        <h2>UTM Summary</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>UTM Source</th>
+              <th>UTM Medium</th>
+              <th>UTM Campaign</th>
+              <th>Count</th>
+            </tr>
+          </thead>
+          <tbody id="utm-table-body"></tbody>
+        </table>
+      </section>
+
+      <section class="panel">
+        <h2>Scroll Depth Stats</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Depth Bucket</th>
+              <th>Count</th>
+            </tr>
+          </thead>
+          <tbody id="scroll-table-body"></tbody>
+        </table>
+      </section>
+
+      <section class="panel">
+        <h2>Top Clicked Elements</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Element</th>
+              <th>Count</th>
+            </tr>
+          </thead>
+          <tbody id="top-clicks-table-body"></tbody>
+        </table>
+      </section>
+
+      <section class="panel">
+        <h2>Sponsor Performance</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Sponsor</th>
+              <th>Clicks</th>
+              <th>CTR (%)</th>
+            </tr>
+          </thead>
+          <tbody id="sponsors-table-body"></tbody>
+        </table>
+      </section>
+
+      <section class="panel">
+        <h2>Session Summary</h2>
+        <div class="cards">
+          <article class="card">
+            <h2>Total Sessions</h2>
+            <p id="total-sessions">0</p>
+          </article>
+          <article class="card">
+            <h2>Avg Events / Session</h2>
+            <p id="avg-events-session">0</p>
+          </article>
+          <article class="card">
+            <h2>Avg Pageviews / Session</h2>
+            <p id="avg-pageviews-session">0</p>
+          </article>
+          <article class="card">
+            <h2>Avg Session Duration (s)</h2>
+            <p id="avg-session-duration">0</p>
+          </article>
+          <article class="card">
+            <h2>Bounce Rate (%)</h2>
+            <p id="bounce-rate">0</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
